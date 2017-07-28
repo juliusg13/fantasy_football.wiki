@@ -1,9 +1,9 @@
 Much better than watsapp, So this is for the:
 stofna nýtt borð
 
-'table name'     should change for     ''choose games '' 
-                                          it will open the 'calendary' with games. 
-                                          (the player will choose 5 games + 2 games tide breakers) 
+~~'table name'     should change for     ''choose games '' ~~
+                                          ~~it will open the 'calendary' with games.~~
+                                          ~~(the player will choose 5 games + 2 games tide breakers)~~
                                         
                                         
 ~~'player 5 to 10'   should change for   (Private or Public)~~
@@ -36,3 +36,5 @@ and sexy red, yellow or white or something version of the text: PRIVATE
 Also i need a button that is just like the "Button_ChooseAGAme" with the text "Invite friends with SMS"
 ----------------
 Button that says Create, or ADD table you know, upgrade graphics in style to other in this scene.
+----------------
+I need graphcis for this: the player will choose 5 games + 2 games tide breakers
