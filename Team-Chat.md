@@ -38,3 +38,8 @@ Also i need a button that is just like the "Button_ChooseAGAme" with the text "I
 Button that says Create, or ADD table you know, upgrade graphics in style to other in this scene.
 ----------------
 I need graphcis for this: the player will choose 5 games + 2 games tide breakers
+----------------
+need profile design, only profile pic now.
+----------------
+need join other table design. empty screen right now. green for 1-3 people on table, yellow for 4-9 and red at 10/10?
+----------------
