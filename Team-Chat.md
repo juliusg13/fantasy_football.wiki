@@ -7,9 +7,9 @@ stofna nýtt borð
                                         
                                         
 ~~'player 5 to 10'   should change for   (Private or Public)~~
-                                       -Private 'open next page with 2 buttons' 
-                                                -text 'Envite friends via sms' 
-                                                - button 'back' to create table~~
+                                      ~~ -Private 'open next page with 2 buttons' ~~
+                                            ~~    -text 'Envite friends via sms' ~~
+                                            ~~    - button 'back' to create table~~
 Place bet 
 ...
 
